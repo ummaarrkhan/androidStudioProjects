@@ -1,0 +1,135 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/sheetTitle"
+        android:text="Add New Task"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Title"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:paddingTop="10dp"/>
+
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Enter task title"
+        android:textColor="@color/black"
+        android:minHeight="48dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:paddingTop="10dp"/>
+
+    <EditText
+        android:id="@+id/etDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/black"
+        android:hint="Enter task description"
+        android:minHeight="48dp" />
+
+    <TextView
+        android:text="Category"
+        android:layout_marginTop="18dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            tools:ignore="ExtraText">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPersonal"
+                android:layout_width="0dp"
+                android:textColor="@color/black"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Personal"
+                app:backgroundTint="@color/category_color_selector"
+                app:cornerRadius="8dp"
+                android:textAllCaps="false"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWork"
+                android:layout_width="0dp"
+                android:textColor="@color/black"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Work"
+                app:backgroundTint="@color/category_color_selector"
+                app:cornerRadius="8dp"
+                android:textAllCaps="false"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLearning"
+                android:layout_width="0dp"
+                android:textColor="@color/black"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Learning"
+                app:backgroundTint="@color/category_color_selector"
+                app:cornerRadius="8dp"
+                android:textAllCaps="false"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHealth"
+                android:layout_width="0dp"
+                android:textColor="@color/black"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Health"
+                app:backgroundTint="@color/category_color_selector"
+                app:cornerRadius="8dp"
+                android:textAllCaps="false"/>
+        </LinearLayout>
+
+    <Button
+        android:id="@+id/btnAddTask"
+        android:text="Add Task"
+        android:textColor="@color/black"
+        android:layout_marginTop="24dp"
+        android:layout_width="match_parent"
+        android:backgroundTint="#4285F4"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
+</LinearLayout>

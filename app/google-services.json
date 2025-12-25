@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "400577098170",
+    "firebase_url": "https://last-try-f736c-default-rtdb.firebaseio.com",
+    "project_id": "last-try-f736c",
+    "storage_bucket": "last-try-f736c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400577098170:android:b2e3c071d292721892ad83",
+        "android_client_info": {
+          "package_name": "com.example.last_try"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD__KBHL7TKOogCTZdcJWJ6uN2julDY3Lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
